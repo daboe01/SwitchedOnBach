@@ -6,8 +6,7 @@
 
 Built with [Cappuccino](https://github.com/cappuccino/cappuccino) and the Aristo3 theme · Web Audio · no plugins, no build step for the app itself
 
-<!-- SCREENSHOT: replace screenshot.png with your own capture (about 1440 × 900 works well) -->
-![Switched-On Bach II: three Moog-style voices patched on the patchbay](screenshot.png)
+<img width="1440" height="826" alt="Bildschirmfoto 2026-12-01 um 09 38 20" src="https://github.com/user-attachments/assets/ad8b4ee9-1f77-486d-ba53-312143e1cd9f" />
 
 </div>
 

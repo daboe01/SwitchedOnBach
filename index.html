@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--
+ index.html
+ Switched-On Bach II - a modular synthesizer on the Cappuccino patchbay
+
+ Copyright (c) 2023-2026 Daniel Boehringer
+ SPDX-License-Identifier: MIT
+-->
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="initial-scale=1.0, user-scalable=no" />
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+        <meta name="theme-color" content="#FBFBFC" />
+
+        <title>Switched-On Bach II</title>
+
+        <script type="text/javascript">
+            OBJJ_MAIN_FILE = "main.j";
+        </script>
+
+        <script type="text/javascript" src="Frameworks/Objective-J/Objective-J.js" charset="UTF-8"></script>
+
+        <style type="text/css">
+            html, body { margin: 0; padding: 0; height: 100%; background: #F3F4F6; }
+            #loading {
+                position: absolute; inset: 0;
+                display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+                font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+                color: rgba(0, 0, 0, 0.85);
+            }
+            #loading h1 { margin: 0; font-size: 22px; font-weight: 600; letter-spacing: -0.01em; }
+            #loading p { margin: 0; font-size: 13px; color: rgba(0, 0, 0, 0.5); }
+            /* four little cables, one per signal colour */
+            #loading .cables { display: flex; gap: 6px; }
+            #loading .cables span {
+                width: 26px; height: 5px; border-radius: 3px;
+                animation: plug 1.2s ease-in-out infinite;
+            }
+            #loading .cables span:nth-child(1) { background: #F2A516; }
+            #loading .cables span:nth-child(2) { background: #8E4EC6; animation-delay: 0.15s; }
+            #loading .cables span:nth-child(3) { background: #1F9E74; animation-delay: 0.30s; }
+            #loading .cables span:nth-child(4) { background: #E5484D; animation-delay: 0.45s; }
+            @keyframes plug { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+            @media (prefers-reduced-motion: reduce) { #loading .cables span { animation: none; opacity: 1; } }
+        </style>
+    </head>
+
+    <body>
+        <div id="cappuccino-body">
+            <div id="loading">
+                <div class="cables"><span></span><span></span><span></span><span></span></div>
+                <h1>Switched-On Bach II</h1>
+                <p>Patching the voices&hellip;</p>
+                <noscript><p>Switched-On Bach II needs JavaScript to run.</p></noscript>
+            </div>
+        </div>
+    </body>
+</html>

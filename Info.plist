@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CPApplicationDelegateClass</key>
+    <string>AppController</string>
+    <key>CPBundleName</key>
+    <string>Switched-On Bach II</string>
+    <key>CPPrincipalClass</key>
+    <string>CPApplication</string>
+    <key>CPDefaultTheme</key>
+    <string>Aristo3</string>
+    <key>CPSystemFontFace</key>
+    <string>-apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif</string>
+    <key>CPSystemFontSize</key>
+    <string>13</string>
+</dict>
+</plist>
